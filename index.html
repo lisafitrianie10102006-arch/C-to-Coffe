@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<!-- saved from url=(0059)file:///C:/Users/ThinkPad/Documents/website-umkm/index.html -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C to Coffee - Dari Biji Pilihan ke Cangkirmu</title>
+  <link rel="stylesheet" href="./index_files/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">C to Coffee</div>
+    <ul class="nav-links">
+      <li><a href="file:///C:/Users/ThinkPad/Documents/website-umkm/index.html#home">Home</a></li>
+      <li><a href="file:///C:/Users/ThinkPad/Documents/website-umkm/index.html#about">About</a></li>
+      <li><a href="file:///C:/Users/ThinkPad/Documents/website-umkm/index.html#products">Menu &amp; Produk</a></li>
+      <li><a href="file:///C:/Users/ThinkPad/Documents/website-umkm/index.html#gallery">Galeri</a></li>
+      <li><a href="file:///C:/Users/ThinkPad/Documents/website-umkm/index.html#contact">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- 1. HOME -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>C to Coffee</h1>
+      <p class="tagline">"Crafted from Cup to Comfort — Seduhan Hangat untuk Setiap Ceritamu."</p>
+      <p>Menyajikan kopi pilihan nusantara dengan racikan modern, siap menemani produktivitas harian hingga santai di rumah.</p>
+      <a href="file:///C:/Users/ThinkPad/Documents/website-umkm/index.html#products" class="btn-primary">Lihat Menu &amp; Produk</a>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2>Tentang C to Coffee</h2>
+      <p><strong>C to Coffee</strong> lahir dari kecintaan kami terhadap kopi lokal Indonesia. Kami bekerja sama langsung dengan petani kopi untuk menghadirkan biji kopi segar yang dipanggang (*roasting*) setiap minggu.</p>
+      <br>
+      <p><strong>Keunggulan Kami:</strong> 100% Biji Kopi Arabika &amp; Robusta Pilihan • Tanpa Pengawet • Tersedia Kemasan Siap Minum &amp; Seduh Sendiri.</p>
+    </div>
+  </section>
+
+  <!-- 3. PRODUCTS (5 Produk untuk UTS & Persiapan UAS) -->
+  <section id="products" class="section">
+    <div class="container">
+      <h2>Menu &amp; Produk Kami</h2>
+      
+      <!-- Filter JavaScript -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" onclick="filterProduct('all', this)">Semua</button>
+        <button class="filter-btn" onclick="filterProduct('minuman', this)">Siap Minum</button>
+        <button class="filter-btn" onclick="filterProduct('kemasan', this)">Kopi Kemasan</button>
+      </div>
+
+      <div class="product-grid">
+        <!-- Produk 1 -->
+        <div class="product-card" data-category="minuman" style="display: block;">
+          <img src="./index_files/kopi1.jpeg" alt="C Signature Aren Latte">
+          <div class="product-info">
+            <h3>Capucino Iced</h3>
+            <p>Perpaduan espresso house blend dengan susu segar dan gula aren organik.</p>
+            <p class="price">Rp 40.000</p>
+            <button class="btn-detail" onclick="openModal('C Signature Aren Latte', 'Rp 18.000', 'Espresso 100% Arabika-Robusta dipadukan dengan susu UHT full cream dan gula aren murni. Tersedia ukuran 250ml.')">Detail Produk</button>
+          </div>
+        </div>
+
+        <!-- Produk 2 -->
+        <div class="product-card" data-category="minuman" style="display: block;">
+          <img src="./index_files/kopi2.jpeg" alt="Kopi Susu Literan 1L">
+          <div class="product-info">
+            <h3>Capucino Hot</h3>
+            <p>Kemasan botol 1 liter praktis untuk stok ngopi di rumah atau bareng teman.</p>
+            <p class="price">Rp 35.000</p>
+            <button class="btn-detail" onclick="openModal('Kopi Susu C-to-Go (1 Liter)', 'Rp 65.000', 'Tahan hingga 4 hari di dalam kulkas. Cocok untuk 5-6 gelas sajian.')">Detail Produk</button>
+          </div>
+        </div>
+
+        <!-- Produk 3 -->
+        <div class="product-card" data-category="kemasan" style="display: block;">
+          <img src="./index_files/kopi3.jpeg" alt="House Blend Roasted Beans">
+          <div class="product-info">
+            <h3>Daily kick (Double Esspreso)</h3>
+            <p>Biji kopi sangrai medium-dark dengan aroma cokelat dan karamel yang kuat.</p>
+            <p class="price">Rp 45.000</p>
+            <button class="btn-detail" onclick="openModal('C House Blend Beans (200gr)', 'Rp 55.000', 'Komposisi 70% Arabika Gayo &amp; 30% Robusta Temanggung. Tersedia pilihan biji utuh atau giling.')">Detail Produk</button>
+          </div>
+        </div>
+
+        <!-- Produk 4 -->
+        <div class="product-card" data-category="kemasan" style="display: block;">
+          <img src="./index_files/kopi4.jpeg" alt="Drip Bag Coffee Box">
+          <div class="product-info">
+            <h3>Cold Milk Coffe</h3>
+            <p>Ngopi ala kafe tanpa mesin, cukup seduh dengan air panas di mana saja.</p>
+            <p class="price">Rp 40.000</p>
+            <button class="btn-detail" onclick="openModal('C Drip Bag Coffee (Isi 5)', 'Rp 35.000', 'Praktis dibawa traveling atau ke kantor. Berisi 5 sachet kopi bubuk murni 12gr dengan filter gantung.')">Detail Produk</button>
+          </div>
+        </div>
+
+        <!-- Produk 5 -->
+        <div class="product-card" data-category="minuman" style="display: block;">
+          <img src="./index_files/kopi5.jpeg" alt="Caramel Macchiato">
+          <div class="product-info">
+            <h3>Iced Caramel Macchiato</h3>
+            <p>Espresso Latte hot.</p>
+            <p class="price">Rp 35.000</p>
+            <button class="btn-detail" onclick="openModal('Iced Caramel Macchiato', 'Rp 22.000', 'Rasa manis karamel yang seimbang dengan pahitnya espresso pilihan.')">Detail Produk</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. GALLERY -->
+  <section id="gallery" class="section bg-light">
+    <div class="container">
+      <h2>Galeri C to Coffee</h2>
+      <div class="gallery-grid">
+        <img src="./index_files/kopi1.jpeg" alt="Suasana Kedai">
+        <img src="./index_files/kopi3.jpeg" alt="Proses Roasting Kopi">
+        <img src="./index_files/kopi4.jpeg" alt="Penyajian Barista">
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CONTACT -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>Lokasi &amp; Kontak</h2>
+      <p>📍 Alamat: Jl. Raya Narogong,Kec. Cileungsi, <kab class="Bogor"></kab>, Jawa Barat</p>
+      <p>🕒 Jam Operasional: Setiap Hari (09:00 – 21.00 WIB)</p>
+      <p>📱 WhatsApp: 083831220823 | Instagram: @ctocoffee.id</p>
+    </div>
+  </section>
+
+  <!-- POP-UP MODAL -->
+  <div id="productModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal()">×</span>
+      <h3 id="modalTitle">Nama Produk</h3>
+      <p id="modalPrice" class="price">Harga</p>
+      <p id="modalDesc">Deskripsi</p>
+      <!-- Tombol ini nanti diisi link Shopee/Tokopedia saat UAS -->
+      <a href="file:///C:/Users/ThinkPad/Documents/website-umkm/index.html#contact" class="btn-primary" onclick="closeModal()">Beli Sekarang</a>
+    </div>
+  </div>
+
+  <script src="./index_files/script.js"></script>
+
+</body></html>
